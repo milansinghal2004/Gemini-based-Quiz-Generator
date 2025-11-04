@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prep Master AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.3.136/pdf.min.mjs" type="module"></script>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0"
+  }
+}
+</script>
+<style>
+    /* Custom Range Slider Styles for a smoother experience */
+    input[type="range"] {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 100%;
+        background: transparent;
+        cursor: pointer;
+    }
+
+    /* Webkit (Chrome, Safari) */
+    input[type="range"]::-webkit-slider-runnable-track {
+        background: #1f2937; /* gray-800 */
+        height: 0.5rem;
+        border-radius: 0.5rem;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        margin-top: -4px; /* Vertically center */
+        background-color: #a855f7; /* purple-500 */
+        height: 1.25rem;
+        width: 1.25rem;
+        border-radius: 9999px;
+        transition: background-color 0.2s ease-in-out, transform 0.2s ease-in-out;
+    }
+    input[type="range"]:hover::-webkit-slider-thumb {
+        background-color: #9333ea; /* purple-600 */
+        transform: scale(1.1);
+    }
+    input[type="range"]:focus::-webkit-slider-thumb {
+        box-shadow: 0 0 0 4px #0D1117, 0 0 0 6px #a855f7;
+    }
+
+    /* Firefox */
+    input[type="range"]::-moz-range-track {
+        background: #1f2937; /* gray-800 */
+        height: 0.5rem;
+        border-radius: 0.5rem;
+    }
+    input[type="range"]::-moz-range-thumb {
+        background-color: #a855f7; /* purple-500 */
+        height: 1.25rem;
+        width: 1.25rem;
+        border-radius: 9999px;
+        border: none;
+        transition: background-color 0.2s ease-in-out, transform 0.2s ease-in-out;
+    }
+     input[type="range"]:hover::-moz-range-thumb {
+        background-color: #9333ea; /* purple-600 */
+        transform: scale(1.1);
+    }
+    input[type="range"]:focus::-moz-range-thumb {
+         box-shadow: 0 0 0 4px #0D1117, 0 0 0 6px #a855f7;
+    }
+</style>
+</head>
+<body class="bg-[#0D1117] text-gray-200">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

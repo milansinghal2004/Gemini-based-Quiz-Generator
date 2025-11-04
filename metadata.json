@@ -1,0 +1,5 @@
+{
+  "name": "Prep Master AI",
+  "description": "An intelligent quiz generator that creates multiple-choice questions from uploaded PDF documents or user-specified topics to supercharge your learning and preparation.",
+  "requestFramePermissions": []
+}
